@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wall Visualization</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='2' width='12' height='12' fill='%23e67e22'/%3E%3C/svg%3E" type="image/svg+xml">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Wall Visualization</h1>
+    
+    <div class="main-container">
+        <!-- Left Character and Result -->
+        <div class="character left-char">
+            <div class="head"></div>
+            <div class="body"></div>
+            <div id="visibleFromLeft" class="result">Visible from Left: 0</div>
+        </div>
+        
+        <div id="visualization-area"></div>
+
+        <!-- Right Character and Result -->
+        <div class="character right-char">
+            <div class="head"></div>
+            <div class="body"></div>
+            <div id="visibleFromRight" class="result">Visible from Right: 0</div>
+        </div>
+        
+        <div class="ground"></div>
+    </div>
+
+    <!-- Input section -->
+    <div class="input-section">
+        <input type="number" id="numWalls" placeholder="Number of Walls" min="1">
+        <input type="text" id="wallHeights" placeholder="eg.,2#5#4...">
+        <button id="visualizeBtn">Visualize Walls</button>
+    </div>
+    
+    <div id="error-message"></div>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+</body>
+</html>
